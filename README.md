@@ -60,7 +60,7 @@ Após inserir os campos necessários, clique em "Baixar" e aguarde que o process
 **Pronto! Após finalizar todo processo de download, verifique o local selecionado para inserção dos arquivos e divirta-se."**
 ## 📌 Objetivo do projeto
 
-Este projeto foi desenvolvido com a finalidade de facilitar o download de vídeos/áudios para utilização pessoal, profissional e/ou educacional. Visando a abstinência total de qualquer tipo de anuncio ou lucro financeiro. Além de servir como projeto prático para fins de aprendizagem pessoal/profissional.
+Este projeto foi desenvolvido com a finalidade de facilitar o download de vídeos/áudios para utilização pessoal e/ou educacional. Visando a abstinência total de qualquer tipo de anuncio ou lucro financeiro. Além de servir como projeto prático para fins de aprendizagem pessoal/profissional.
 
 ## 🔮 Próximos passos
 
@@ -69,6 +69,7 @@ Algumas melhorias planejadas para o projeto:
 * [ ] Adicionar suporte para mais extensões;
 * [ ] Melhorar o tratamento de erros;
 * [ ] Permitir importação de outras plataformas;
+* [ ] Adicionar codecs compatíveis com multimídas de carros e outros afins.
 
 ---
 
